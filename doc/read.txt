@@ -1,0 +1,20 @@
+说明：
+    1.systick 是tim6
+    2.用户定时器是 tim3
+    TIM3 配置页检查：
+        项目					值
+        Clock Source 			Internal Clock
+        Channel 1				PWM Generation CH1
+        PSC						64-1
+        Counter Period (ARR)	999
+        Pulse					500
+        Mode					PWM mode 1
+    现在的状态总结
+        项目			        状态
+        TIM3 计数	            正常
+        PWM 输出		        1 kHz 方波
+        引脚映射		        PC6（你板子上的 TIM3_CH1）
+        中断			        已开启
+        tim3_cnt	            正在累加
+        示波器		            能测到
+            
